@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monte Alto Coffee | Premium Coffee Shop</title>
+    <meta name="description" content="Experience the finest blends crafted with passion at Monte Alto Coffee. Quality coffees from Peru, artisan pastries, and a cozy atmosphere.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="header" id="top">
+        <div class="container header-content">
+            <a href="#home" class="logo">
+                <img src="Images/footer.png" alt="Monte Alto Coffee Logo" class="logo-img">
+            </a>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-item" id="nav-home">
+                    <span class="nav-icon">
+                        <img class="icon-off" src="Images/home_off.png" alt="">
+                        <img class="icon-on"  src="Images/home_on.png"  alt="">
+                    </span>
+                    Home
+                </a>
+                <a href="#about" class="nav-item" id="nav-about">
+                    <span class="nav-icon">
+                        <img class="icon-off" src="Images/about_off.png" alt="">
+                        <img class="icon-on"  src="Images/about_on.png"  alt="">
+                    </span>
+                    About
+                </a>
+                <a href="#coffee" class="nav-item" id="nav-coffee">
+                    <span class="nav-icon">
+                        <img class="icon-off" src="Images/coffee_off.png" alt="">
+                        <img class="icon-on"  src="Images/coffee_on.png"  alt="">
+                    </span>
+                    Coffee
+                </a>
+                <a href="#desserts" class="nav-item" id="nav-desserts">
+                    <span class="nav-icon">
+                        <img class="icon-off" src="Images/desserts_off.png" alt="">
+                        <img class="icon-on"  src="Images/desserts_on.png"  alt="">
+                    </span>
+                    Desserts
+                </a>
+                <a href="#contact" class="nav-item" id="nav-contact">
+                    <span class="nav-icon">
+                        <img class="icon-off" src="Images/contact_off.png" alt="">
+                        <img class="icon-on"  src="Images/contact_on.png"  alt="">
+                    </span>
+                    Contact
+                </a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-tagline">Est. 1997 · Monte Alto Coffee</p>
+                <h1>Awaken Your <br><span class="highlight">Senses</span></h1>
+                <p class="hero-desc">Experience the finest Peruvian blends crafted with passion. Let every sip transport you to a world of rich flavours and comforting aromas.</p>
+                <div class="hero-btns">
+                    <a href="#coffee" class="btn primary-btn">Explore Coffee</a>
+                    <a href="#about" class="btn outline-btn">Our Story</a>
+                </div>
+            </div>
+            <div class="hero-product">
+                <img src="Images/latte.png" alt="Signature Latte" class="hero-latte float-anim">
+                <img src="Images/coffebeans.png" alt="Coffee Beans" class="hero-beans spin-slow">
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ===== HEADER BANNER STRIP ===== -->
+    <div class="header-strip">
+        <img src="Images/header.jpg" alt="May your coffee be strong and your Monday be short" class="strip-img">
+    </div>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about section">
+        <div class="container about-grid">
+            <div class="about-images">
+                <img src="Images/coffee_harvest.jpg" alt="Quality Coffees from Peru" class="about-main-img">
+                <img src="Images/1.jpg" alt="Coffee Details" class="about-overlay-img">
+            </div>
+            <div class="about-text">
+                <p class="section-label">Who We Are</p>
+                <h2>Our <span class="highlight">Heritage</span></h2>
+                <p>Since 1997, we've sourced the finest beans straight from Peruvian highlands — fair-trade certified and hand-selected by expert farmers. Every cup tells a story of tradition, sustainability, and pure passion.</p>
+                <p>We believe great coffee starts long before the brew — it starts at the farm, the harvest, and the careful roast.</p>
+                <div class="about-badges">
+                    <img src="Images/events.png" alt="Events & Specials" class="badge-img">
+                    <div class="badge-text">
+                        <h4>Live Events Every Weekend</h4>
+                        <p>Jazz nights, barista workshops & cupping sessions</p>
+                    </div>
+                </div>
+                <a href="#coffee" class="btn primary-btn">See Our Coffee</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COFFEE SECTION ===== -->
+    <section id="coffee" class="coffee section dark-section" style="background-image: url('Images/coffeetile.jpg');">
+        <div class="dark-overlay"></div>
+        <div class="container" style="position:relative; z-index:2;">
+            <p class="section-label light">What We Serve</p>
+            <h2 class="text-center">Signature <span class="highlight">Coffee</span></h2>
+            <div class="coffee-showcase">
+                <div class="coffee-hero-card">
+                    <img src="Images/hero_img.jpg" alt="Our Signature Coffee" class="coffee-hero-img">
+                    <div class="coffee-hero-badge">
+                        <img src="Images/coffebeans.png" alt="Beans">
+                        <span>Premium Blend</span>
+                    </div>
+                </div>
+                <div class="coffee-info">
+                    <h3>Crafted to Perfection</h3>
+                    <p>Our master baristas transform hand-picked Peruvian beans into extraordinary experiences. From a velvety flat white to a bold espresso — every cup is a masterpiece.</p>
+                    <div class="coffee-items-grid">
+                        <div class="coffee-item">
+                            <img src="Images/latte.png" alt="Latte">
+                            <span>Latte</span>
+                        </div>
+                        <div class="coffee-item">
+                            <img src="Images/coffebeans.png" alt="Espresso">
+                            <span>Espresso</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU SECTION ===== -->
+    <section id="menu" class="menu-section section">
+        <div class="container">
+            <p class="section-label">Full Menu</p>
+            <h2>All <span class="highlight">Day</span> Dining</h2>
+            <div class="menu-grid">
+                <div class="menu-card" id="menu-drinks">
+                    <div class="menu-card-img">
+                        <img src="Images/drinks.jpeg" alt="Drinks">
+                        <div class="menu-card-overlay">
+                            <a href="#coffee" class="btn outline-btn small-btn">View More</a>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Signature Drinks</h3>
+                        <p>Espresso · Lattes · Macchiatos · Cold Brews</p>
+                    </div>
+                </div>
+                <div class="menu-card" id="menu-desserts">
+                    <div class="menu-card-img">
+                        <img src="Images/desert.jpg" alt="Desserts">
+                        <div class="menu-card-overlay">
+                            <a href="#desserts" class="btn outline-btn small-btn">View More</a>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Sweet Treats</h3>
+                        <p>Cakes · Pastries · Puddings · Mousse</p>
+                    </div>
+                </div>
+                <div class="menu-card" id="menu-pizza">
+                    <div class="menu-card-img">
+                        <img src="Images/pizza.jpg" alt="Pizza">
+                        <div class="menu-card-overlay">
+                            <a href="#contact" class="btn outline-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Artisan Pizzas</h3>
+                        <p>Wood-fired · Fresh toppings · House-made dough</p>
+                    </div>
+                </div>
+                <div class="menu-card" id="menu-salads">
+                    <div class="menu-card-img">
+                        <img src="Images/salads.jpg" alt="Salads">
+                        <div class="menu-card-overlay">
+                            <a href="#contact" class="btn outline-btn small-btn">Order Now</a>
+                        </div>
+                    </div>
+                    <div class="menu-card-body">
+                        <h3>Fresh Salads</h3>
+                        <p>Organic · Seasonal · Light & vibrant</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DESSERTS SECTION ===== -->
+    <section id="desserts" class="desserts section" style="background-image:url('Images/background.jpg'); background-size:cover; background-attachment:fixed;">
+        <div class="dark-overlay opacity60"></div>
+        <div class="container" style="position:relative; z-index:2;">
+            <p class="section-label light">Sweet Corner</p>
+            <h2 class="text-center light-text">Our <span class="highlight">Desserts</span></h2>
+            <div class="dessert-grid">
+                <div class="dessert-card">
+                    <img src="Images/cake.png" alt="Cake" class="dessert-icon">
+                    <h3>Artisan Cakes</h3>
+                    <p>Layered, frosted, and made fresh daily using finest Belgian chocolate and seasonal fruits.</p>
+                </div>
+                <div class="dessert-feature">
+                    <img src="Images/desert.jpg" alt="Dessert Feature">
+                    <div class="dessert-feature-text">
+                        <h3>Chef's Special</h3>
+                        <p>Rotating weekly dessert — always something new to delight your palate.</p>
+                    </div>
+                </div>
+                <div class="dessert-card">
+                    <img src="Images/cake.png" alt="Pastries" class="dessert-icon flip">x
+                    <h3>French Pastries</h3>
+                    <p>Croissants, éclairs, and macarons baked fresh each morning in our on-site kitchen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <p class="section-label">Atmosphere</p>
+            <h2>Life at <span class="highlight">Monte Alto</span></h2>
+            <div class="gallery-masonry">
+                <div class="gallery-col">
+                    <img src="Images/img_1.jpg" alt="Gallery image 1" class="gal-img">
+                    <img src="Images/3.jpg"     alt="Gallery image 3" class="gal-img">
+                </div>
+                <div class="gallery-col tall">
+                    <img src="Images/2.jpg"     alt="Gallery image 2" class="gal-img main-gal">
+                </div>
+                <div class="gallery-col">
+                    <img src="Images/1.jpg"     alt="Gallery image 4" class="gal-img">
+                    <img src="Images/salads.jpg" alt="Fresh food"      class="gal-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FULL BANNER IMAGE ===== -->
+    <div class="full-banner">
+        <img src="Images/banner.jpg" alt="All Day Dining" class="full-banner-img">
+        <div class="full-banner-text">
+            <h2>All Day Dining, <span class="highlight">Every Day</span></h2>
+            <p>Breakfast · Brunch · Lunch · Dinner · Late Night</p>
+        </div>
+    </div>
+
+    <!-- ===== SUBSCRIBE SECTION ===== -->
+    <section class="subscribe" style="background-image: url('Images/subscribe.jpg');">
+        <div class="subscribe-overlay"></div>
+        <div class="container sub-content">
+            <div class="glass-card">
+                <p class="section-label light">Stay Connected</p>
+                <h2>Join Our <span class="highlight">Coffee Club</span></h2>
+                <p>Get exclusive offers, brewing tips, and first access to our seasonal blends delivered to your inbox.</p>
+                <form class="sub-form" id="subscribe-form" onsubmit="handleSubscribe(event)">
+                    <input type="email" id="email-input" placeholder="Your email address" required>
+                    <button type="submit" class="btn primary-btn" id="subscribe-btn">Subscribe</button>
+                </form>
+                <p class="sub-note" id="sub-msg"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact section">
+        <div class="container contact-grid">
+            <div class="contact-text">
+                <p class="section-label">Find Us</p>
+                <h2>Visit <span class="highlight">Monte Alto</span></h2>
+                <p>We'd love to see you. Drop by anytime — we have a warm seat and a perfect cup waiting for you.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Coffee Lane,bhubaneswar,odisha</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon–Fri: 7am – 10pm<br>Sat–Sun: 8am – 11pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 8260767469</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>coffeshop43@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" id="contact-form" onsubmit="handleContact(event)">
+                <h3>Send a Message</h3>
+                <input type="text" id="contact-name" placeholder="Your Name" required>
+                <input type="email" id="contact-email" placeholder="Your Email" required>
+                <textarea id="contact-msg" rows="5" placeholder="Your message..." required></textarea>
+                <button type="submit" class="btn primary-btn" id="contact-btn">Send Message</button>
+                <p class="sub-note" id="contact-success"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-bg" style="background-image:url('Images/background.jpg');"></div>
+        <div class="footer-overlay-dark"></div>
+        <div class="container footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="Images/footer.png" alt="Monte Alto Coffee" class="footer-logo">
+                    <p>Brewing happiness since 1997. Quality coffees sourced directly from Peruvian highlands.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#coffee">Coffee</a></li>
+                        <li><a href="#desserts">Desserts</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-row">
+                        <a href="#" class="social-btn" id="fb-link">Facebook</a>
+                        <a href="#" class="social-btn" id="ig-link">Instagram</a>
+                        <a href="#" class="social-btn" id="tw-link">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <p class="footer-copy">&copy; 2026 Monte Alto Coffee. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#home" class="back-to-top" id="back-top" aria-label="Back to top">&#8679;</a>
+
+    <script>
+        // ── Active nav highlight on scroll ──
+        const sections = document.querySelectorAll('section[id], header[id]');
+        const navItems = document.querySelectorAll('.nav-item');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(sec => {
+                const top = sec.offsetTop - 80;
+                if (window.scrollY >= top) current = sec.id;
+            });
+            navItems.forEach(item => {
+                item.classList.remove('active');
+                if (item.getAttribute('href') === '#' + current) {
+                    item.classList.add('active');
+                }
+            });
+
+            // Back to top button
+            const btn = document.getElementById('back-top');
+            btn.style.opacity = window.scrollY > 400 ? '1' : '0';
+            btn.style.pointerEvents = window.scrollY > 400 ? 'all' : 'none';
+        });
+
+        // ── Smooth scroll for all anchor links ──
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // Close mobile menu
+                    document.getElementById('nav').classList.remove('open');
+                }
+            });
+        });
+
+        // ── Hamburger mobile menu ──
+        document.getElementById('hamburger').addEventListener('click', () => {
+            document.getElementById('nav').classList.toggle('open');
+        });
+
+        // ── Subscribe form ──
+        function handleSubscribe(e) {
+            e.preventDefault();
+            const msg = document.getElementById('sub-msg');
+            msg.textContent = '✅ Thank you! You\'re now part of our Coffee Club.';
+            msg.style.color = '#d4a373';
+            document.getElementById('subscribe-form').reset();
+        }
+
+        // ── Contact form ──
+        function handleContact(e) {
+            e.preventDefault();
+            const msg = document.getElementById('contact-success');
+            msg.textContent = '✅ Message sent! We\'ll get back to you within 24 hours.';
+            msg.style.color = '#d4a373';
+            document.getElementById('contact-form').reset();
+        }
+
+        // ── Intersection Observer for fade-in animations ──
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.menu-card, .dessert-card, .gal-img, .about-grid, .coffee-showcase').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
